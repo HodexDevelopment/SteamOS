@@ -5,7 +5,14 @@ plugins {
 
 android {
     namespace = "com.hodex.steamos"
-    compileSdk = 34
+    sourceSets {
+        getByName("main") {
+            manifest.srcFile("main/AndroidManifest.xml")
+            java.srcDirs("main/java")
+            res.srcDirs("main/res")
+        }
+        }
+        
 
     defaultConfig {
         applicationId = "com.hodex.steamos"
